@@ -9,7 +9,6 @@ This repository contains only a BPS patch. It does not contain the game. You nee
 - **Parallax backgrounds** – level backgrounds scroll in layers.
 - **Yoshi coins count** – the five Yoshi coins of a level are shown in the status bar, and collected coins are saved.
 - **Completion star** – a save file with every Yoshi coin gets an extra star on the file select screen. It appears to the right of the exit count; the star on the left is the original one for finding all 96 exits.
-- **Small touch-ups** – a few colour changes and a hint message about green berries.
 
 | | |
 |---|---|
