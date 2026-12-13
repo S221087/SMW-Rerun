@@ -7,12 +7,13 @@ This repository contains only a BPS patch. It does not contain the game. You nee
 ## What's different
 
 - **Parallax backgrounds** – level backgrounds scroll in layers.
-- **Yoshi coins count** – the five Yoshi coins of a level are shown in the status bar, and collected coins are saved.
+- **Yoshi coins count** – the five Yoshi coins of a level are shown in the status bar, and collected coins are saved. On the overworld, a coin icon marks every level where you have all five.
 - **Completion star** – a save file with every Yoshi coin gets an extra star on the file select screen. It appears to the right of the exit count; the star on the left is the original one for finding all 96 exits.
+- **SA-1 enhanced** – the game runs on the SA-1 chip.
 
-| | |
-|---|---|
-| ![File select: all 96 exits plus the Yoshi coin star](screenshots/file_select_star.png) | ![Level with collected Yoshi coins in the status bar](screenshots/level_hud.png) |
+| | | |
+|---|---|---|
+| ![File select: all 96 exits plus the Yoshi coin star](screenshots/file_select_star.png) | ![Level with collected Yoshi coins in the status bar](screenshots/level_hud.png) | ![Overworld: coin icon for a level with all five Yoshi coins](screenshots/overworld_coin.png) |
 
 ## How to apply
 
