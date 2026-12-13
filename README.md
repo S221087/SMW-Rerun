@@ -11,10 +11,12 @@ This repository contains only a BPS patch. It does not contain the game. You nee
 - **Completion star** – a save file with every Yoshi coin gets a star on the file select screen.
 - **Small touch-ups** – a few colour changes and a hint message about green berries.
 
+![Title screen](screenshots/title_screen.png)
+
 | | |
 |---|---|
-| ![File select with completion star](screenshots/file_select_star.jpg) | ![Level with Yoshi coin counter](screenshots/level_hud.jpg) |
-| ![Message box](screenshots/message_box.jpg) | ![Overworld](screenshots/overworld.jpg) |
+| ![File select with completion star](screenshots/file_select_star.png) | ![Level with Yoshi coin counter in the status bar](screenshots/level_hud.png) |
+| ![Message box](screenshots/message_box.png) | ![Overworld](screenshots/overworld.png) |
 
 ## How to apply
 
