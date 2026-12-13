@@ -1,0 +1,37 @@
+# SMW Rerun
+
+A light remix of Super Mario World (SNES, US version). The original levels and English text stay as they are; a few things are added on top.
+
+This repository contains only a BPS patch. It does not contain the game. You need your own copy of the original ROM.
+
+## What's different
+
+- **Parallax backgrounds** – level backgrounds scroll in layers.
+- **Yoshi coins count** – the five Yoshi coins of a level are shown in the status bar, and collected coins are saved.
+- **Completion star** – a save file with every Yoshi coin gets a star on the file select screen.
+- **Small touch-ups** – a few colour changes and a hint message about green berries.
+
+| | |
+|---|---|
+| ![File select with completion star](screenshots/file_select_star.jpg) | ![Level with Yoshi coin counter](screenshots/level_hud.jpg) |
+| ![Message box](screenshots/message_box.jpg) | ![Overworld](screenshots/overworld.jpg) |
+
+## How to apply
+
+1. Get a clean, unmodified `Super Mario World (U) [!]` ROM.
+   - SHA-1 without the 512-byte copier header: `6B47BB75D16514B6A476AA0C73A683A2A4C18765`
+2. Download [Floating IPS (Flips)](https://github.com/Alcaro/Flips).
+3. In Flips choose "Apply Patch", select `SMW Rerun.bps`, then your clean ROM.
+4. Play the result.
+
+The patch works with both headered (`.smc`) and headerless (`.sfc`) clean ROMs.
+
+## Requirements
+
+The patched game uses the SA-1 chip. Use an emulator or flash cart that supports it, for example bsnes, Snes9x, Mesen or an FXPAK Pro.
+
+## Credits
+
+- Super Mario World © Nintendo. This is an unofficial fan project.
+- Built with [Lunar Magic](https://fusoya.eludevisibility.org/lm/) and the SA-1 Pack.
+- Hack by S221087.
