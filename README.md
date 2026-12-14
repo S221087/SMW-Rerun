@@ -2,6 +2,8 @@
 
 A light remix of Super Mario World (SNES, US version). The original levels and English text stay as they are; a few things are added on top.
 
+**Compatible with original SNES hardware, the SNES Classic Mini and all current emulators.**
+
 This repository contains only a BPS patch. It does not contain the game. You need your own copy of the original ROM.
 
 ## What's different
@@ -25,9 +27,11 @@ This repository contains only a BPS patch. It does not contain the game. You nee
 
 The patch works with both headered (`.smc`) and headerless (`.sfc`) clean ROMs.
 
-## Requirements
+## Compatibility
 
-The patched game uses the SA-1 chip. Use an emulator or flash cart that supports it, for example bsnes, Snes9x, Mesen or an FXPAK Pro.
+**Runs on original SNES hardware, on the SNES Classic Mini and on all current emulators.**
+
+The game uses the SA-1 chip, which the patch already includes. On a real console you need a flash cart with SA-1 support, for example an FXPAK Pro.
 
 ## Credits
 
