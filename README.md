@@ -37,4 +37,4 @@ The game uses the SA-1 chip, which the patch already includes. On a real console
 
 - Super Mario World © Nintendo. This is an unofficial fan project.
 - Built with [Lunar Magic](https://fusoya.eludevisibility.org/lm/) and the SA-1 Pack.
-- Hack by S221087.
+- Hack by Saryx22.
