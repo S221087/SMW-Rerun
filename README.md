@@ -38,3 +38,7 @@ The game uses the SA-1 chip, which the patch already includes. On a real console
 - Super Mario World © Nintendo. This is an unofficial fan project.
 - Built with [Lunar Magic](https://fusoya.eludevisibility.org/lm/) and the SA-1 Pack.
 - Hack by Saryx22.
+
+## ☕ Support my work
+
+SMW Rerun is free. If you enjoyed another trip through Dinosaur Land, you can [buy me a coffee on Ko-fi](https://ko-fi.com/saryx22). Thanks for playing!
