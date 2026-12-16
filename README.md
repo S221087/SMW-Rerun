@@ -39,8 +39,6 @@ The game uses the SA-1 chip, which the patch already includes. On a real console
 - Built with [Lunar Magic](https://fusoya.eludevisibility.org/lm/) and the SA-1 Pack.
 - Hack by Saryx22.
 
-## 🍄 One more life?
-
 Making Mario run through Dinosaur Land again takes a lot of mushrooms, countless coins and an unreasonable amount of coffee.
 
 [☕ Give the developer a 1-UP](https://ko-fi.com/saryx22)
