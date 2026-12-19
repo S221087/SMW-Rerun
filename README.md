@@ -1,6 +1,6 @@
 # SMW Rerun
 
-A light remix of Super Mario World (SNES, US version). The original levels and English text stay as they are; a few things are added on top.
+A light remix of Super Mario World (SNES, US version) by **[Saryx22](https://github.com/Saryx22)**. The original levels and English text stay as they are; a few things are added on top.
 
 **Compatible with original SNES hardware, the SNES Classic Mini and all current emulators.**
 
@@ -37,7 +37,7 @@ The game uses the SA-1 chip, which the patch already includes. On a real console
 
 - Super Mario World © Nintendo. This is an unofficial fan project.
 - Built with [Lunar Magic](https://fusoya.eludevisibility.org/lm/) and the SA-1 Pack.
-- Hack by Saryx22.
+- Hack by [Saryx22](https://github.com/Saryx22).
 
 Making Mario run through Dinosaur Land again takes a lot of mushrooms, countless coins and an unreasonable amount of coffee.
 
